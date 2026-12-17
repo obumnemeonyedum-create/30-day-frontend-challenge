@@ -1,0 +1,154 @@
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: grey;
+    color: #333638;
+    line-height: 1.7;
+    padding: 20px;
+}
+
+/* HEADER */
+
+header {
+    background-color: #ffffff;
+    padding: 30px;
+    text-align: center;
+    border: 1px solid #e2e2df;
+    border-radius: 12px;
+    margin: 20px auto;
+    max-width: 1000px;
+}
+
+header h1 {
+    color: #303436;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+/* NAVIGATION */
+
+nav {
+    text-align: center;
+    margin: 25px 0;
+}
+
+nav a {
+    display: inline-block;
+    text-decoration: none;
+    color: #45494b;
+    background-color: #ffffff;
+    padding: 10px 20px;
+    margin: 5px;
+    border: 1px solid #dededb;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #45494b;
+    color: #ffffff;
+}
+
+/* MAIN CONTENT */
+
+main {
+    max-width: 900px;
+    margin: 35px auto;
+}
+
+/* SECTIONS */
+
+section {
+    background-color: #ffffff;
+    padding: 30px;
+    margin-bottom: 25px;
+    border: 1px solid #e1e1de;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+section h2 {
+    color: #45494b;
+    margin-bottom: 15px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #e8e8e5;
+}
+
+section p {
+    margin-bottom: 12px;
+}
+
+/* LISTS */
+
+ul, ol {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* LINKS */
+
+a {
+    color: #62686b;
+}
+
+a:hover {
+    color: #222629;
+}
+
+/* IMAGES */
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    background-color: #e7e7e4;
+    color: #55595b;
+    padding: 20px;
+    margin-top: 35px;
+    border-radius: 10px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    header {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    nav a {
+        padding: 8px 12px;
+        margin: 3px;
+    }
+}
