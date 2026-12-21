@@ -1,0 +1,243 @@
+/* GENERAL STYLING */
+
+:root {
+    --main-color: #173B57;
+    --accent-color: #2F80A8;
+    --dark-text: #252B32;
+    --light-background: #F0F2F4;
+    --white: #FFFFFF;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: grey;
+    color: #333638;
+    line-height: 1.7;
+    padding: 20px;
+}
+
+/* HEADER */
+
+
+header {
+    background-color: #ffffff;
+    padding: 30px;
+    text-align: center;
+    border: 1px solid #e2e2df;
+    border-radius: 12px;
+    margin: 20px auto;
+    max-width: 1000px;
+    background-image: url('img/Hilary1.png');
+    background-size: cover;
+    background-position: center;
+}
+
+
+header h1 {
+    color: #FFFFFF;
+    font-size: 2.25rem;
+    margin-bottom: 8px;
+}
+
+/* NAVIGATION */
+
+nav {
+    text-align: center;
+    margin: 25px 0;
+}
+
+nav a {
+    display: inline-block;
+    text-decoration: none;
+    color: #45494b;
+    background-color: #ffffff;
+    padding: 10px 20px;
+    margin: 5px;
+    border: 1px solid #dededb;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #45494b;
+    color: #ffffff;
+}
+
+/* MAIN CONTENT */
+
+main {
+    max-width: 900px;
+    margin: 35px auto;
+}
+
+/* SECTIONS */
+
+section {
+    background-color: #ffffff;
+    padding: 30px;
+    margin-bottom: 25px;
+    border: 1px solid #e1e1de;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+section h2 {
+    color: #45494b;
+    margin-bottom: 15px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #e8e8e5;
+}
+
+section p {
+    margin-bottom: 12px;
+}
+
+/* LISTS */
+
+ul, ol {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* LINKS */
+
+a {
+    color: #62686b;
+}
+
+a:hover {
+    color: #222629;
+}
+
+/* IMAGES */
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    header {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 1.5625rem;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    nav a {
+        padding: 8px 12px;
+        margin: 3px;
+    }
+}
+/* Typography */
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    color: var(--dark-text);
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+}
+h1 {
+    font-size: 2.25rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+h2 {
+    font-size: 1.75rem;
+    letter-spacing: 0.5px;
+}
+
+h3 {
+    font-size: 1.375rem;
+}
+
+p {
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.6;
+    text-align: left;
+}
+body {
+    background-color: var(--light-background);
+}
+
+header {
+    background-color: var(--main-color);
+    color: var(--white);
+}
+
+section {
+    background-color: var(--white);
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+button {
+    background-color: var(--accent-color);
+    color: var(--white);
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+}
+.hero {
+    background-image: linear-gradient(
+        rgba(23, 59, 87, 0.7),
+        rgba(23, 59, 87, 0.7)
+    ), url("IMG/Hilary.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+    padding: 80px 30px;
+    text-align: center;
+}
+/* FOOTER */
+footer {
+    background-color: var(--main-color);
+    color: var(--white);
+    padding: 20px;
+    text-align: center;
+    width: 100%;
+}
+
+footer p {
+    text-align: center;
+    margin: 10px 0;
+}
+
+footer a {
+    display: inline-block;
+    text-align: center;
+}
